@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Beauty Lounge | Profesyonel Bakım</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/logo3.png" alt="Logo" class="logo-img">
+                <div>Nova <span>Beauty Lounge</span></div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="hizmetler.html">Hizmetlerimiz</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+                <li class="auth-section">
+                    <a href="girisyap.html" class="btn-login">Giriş Yap</a>
+                    <a href="kayit.html" class="btn-register">Kayıt Ol</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-slider-section">
+            <div class="hero-slider-container" id="mainHeroSlider">
+                <!-- Slayt 1 -->
+                <div class="hero-slide slide-cream">
+                    <i class="fas fa-spa hero-slide-icon"></i>
+                    <h2>Cilt Bakımı</h2>
+                    <p>Cildinize özel bakım, doğal bir ışıltı</p>
+                    <a href="hizmetler.html" class="btn-register">Hizmetlerimiz</a>
+                </div>
+                <!-- Slayt 2 -->
+                <div class="hero-slide slide-rose">
+                    <i class="fas fa-eye hero-slide-icon"></i>
+                    <h2>Kalıcı Makyaj</h2>
+                    <p>Her sabah hazır uyanın</p>
+                    <a href="hizmetler.html" class="btn-register">Hizmetlerimiz</a>
+                </div>
+                <!-- Slayt 3 -->
+                <div class="hero-slide slide-sand">
+                    <i class="fas fa-star hero-slide-icon"></i>
+                    <h2>Lazer Epilasyon</h2>
+                    <p>Son teknoloji cihazlarla konforlu uygulama</p>
+                    <a href="hizmetler.html" class="btn-register">Hizmetlerimiz</a>
+                </div>
+                <!-- Slayt 4 -->
+                <div class="hero-slide slide-gold">
+                    <i class="fas fa-heart hero-slide-icon"></i>
+                    <h2>Hoş Geldiniz</h2>
+                    <p>Kendinize ayırdığınız zamanın adresi</p>
+                    <a href="hizmetler.html" class="btn-register">Hizmetlerimiz</a>
+                </div>
+            </div>
+            <button class="hero-slider-btn hero-prev" id="heroPrev"><i class="fas fa-chevron-left"></i></button>
+            <button class="hero-slider-btn hero-next" id="heroNext"><i class="fas fa-chevron-right"></i></button>
+        </section>
+
+        <section class="info-section reveal-left">
+            <div class="content-box">
+                <h2>Neden Biz?</h2>
+                <p>En son teknoloji cihazlar ve uzman kadromuzla yanınızdayız.</p>
+            </div>
+            <div class="image-placeholder">
+                <img src="images/mekan2.jpg" alt="Neden Biz" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px;">
+            </div>
+        </section>
+
+        <section class="info-section reveal-right">
+            <div class="image-placeholder">
+                <img src="images/uzman.jpg" alt="Uzman Kadro" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px;">
+            </div>
+            <div class="content-box">
+                <h2>Uzman Kadro</h2>
+                <p>Alanında deneyimli estetisyenlerimizle en iyi sonuçları garanti ediyoruz.</p>
+            </div>
+        </section>
+
+        <section class="info-section reveal-left">
+            <div class="content-box">
+                <h2>Hijyen Standartları</h2>
+                <p>Sizlerin sağlığı bizim için her şeyden önemli. En yüksek hijyen protokollerini uyguluyoruz.</p>
+            </div>
+            <div class="image-placeholder">
+                <img src="images/islem2.jpg" alt="Hijyen Standartları" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px;">
+            </div>
+        </section>
+
+        <!-- Haberler / Duyurular Slider Bölümü -->
+        <section class="news-section reveal">
+            <h2 class="section-title">Haberler & Kampanyalar</h2>
+            <div class="slider-wrapper">
+                <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <div class="slider-container" id="newsSlider">
+                    <div class="slider-card">
+                        <div class="card-img">
+                            <img src="images/islem3.jpg" alt="Yaz Kampanyası" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px 15px 0 0;">
+                        </div>
+                        <h3>Yaz Kampanyası</h3>
+                        <p>Tüm cilt bakımlarında %20 indirim fırsatını kaçırmayın.</p>
+                    </div>
+                    <div class="slider-card">
+                        <div class="card-img">
+                            <img src="images/mekan3.jpg" alt="Yeni Hizmet" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px 15px 0 0;">
+                        </div>
+                        <h3>Yeni Hizmet</h3>
+                        <p>Lazer epilasyon birimimizde son teknoloji cihazlar aktif!</p>
+                    </div>
+                    <div class="slider-card">
+                        <div class="card-img">
+                            <img src="images/maske2.jpg" alt="Güzellik Sırları" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px 15px 0 0;">
+                        </div>
+                        <h3>Güzellik Sırları</h3>
+                        <p>Evde uygulayabileceğiniz doğal bakım maskeleri rehberimiz yayında.</p>
+                    </div>
+                    <div class="slider-card">
+                        <div class="card-img">
+                            <img src="images/mekan4.jpg" alt="Açılışa Özel" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px 15px 0 0;">
+                        </div>
+                        <h3>Açılışa Özel</h3>
+                        <p>Sadakat kartı oluşturun, her 5. bakımda hediye kazanın.</p>
+                    </div>
+                </div>
+                <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-iletisim">
+                <!-- 1. Sütun: Adres -->
+                <div class="footer-contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Adres</h4>
+                        <p>Örnek Mahallesi, Örnek Sokak No: 1, Zonguldak</p>
+                    </div>
+                </div>
+                <!-- 2. Sütun: İletişim -->
+                <div class="footer-contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>İletişim</h4>
+                        <p>0500 000 00 00</p>
+                    </div>
+                </div>
+                <!-- 3. Sütun: E-Posta -->
+                <div class="footer-contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>E-Posta</h4>
+                        <p>info@example.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2024 Nova Beauty Lounge. Bu site bir demo projesidir; işletme ve iletişim bilgileri örnektir.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

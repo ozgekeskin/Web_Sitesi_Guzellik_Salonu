@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim | Nova Beauty Lounge</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/logo3.png" alt="Logo" class="logo-img">
+                <div>Nova <span>Beauty Lounge</span></div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="hizmetler.html">Hizmetlerimiz</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+                <li class="auth-section">
+                    <a href="girisyap.html" class="btn-login">Giriş Yap</a>
+                    <a href="kayit.html" class="btn-register">Kayıt Ol</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="news-section">
+            <h2 class="section-title">Bize Ulaşın</h2>
+            <div class="slider-wrapper" style="display: block; max-width: 600px; margin: 0 auto;">
+                <form id="contactForm" style="background: #fdfaf7; padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+                    <div style="margin-bottom: 15px;">
+                        <label>Adınız</label>
+                        <input type="text" name="Ad" required style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ddd; border-radius: 5px;">
+                    </div>
+                    <div style="margin-bottom: 15px;">
+                        <label>E-posta</label>
+                        <input type="email" name="E-posta" required style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ddd; border-radius: 5px;">
+                    </div>
+                    <div style="margin-bottom: 15px;">
+                        <label>Mesajınız</label>
+                        <textarea name="Mesaj" required style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ddd; border-radius: 5px; height: 100px;"></textarea>
+                    </div>
+                    <button type="submit" class="btn-register" style="border: none; cursor: pointer; width: 100%;">Gönder</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="content-box contact-details">
+                <h3>İletişim Bilgileri</h3>
+                <div class="contact-info-list">
+                    <div class="contact-info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span class="label">Adres:</span>
+                            <span class="value">Örnek Sokak No: 1, Zonguldak</span>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <span class="label">Tel:</span>
+                            <span class="value">0500 000 00 00</span>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span class="label">E-Posta:</span>
+                            <span class="value">info@example.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-fax"></i>
+                        <div>
+                            <span class="label">Belgegeçer:</span>
+                            <span class="value">0372 000 00 00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="image-placeholder">
+                <iframe src="https://maps.google.com/maps?q=Zonguldak&hl=tr&z=12&output=embed" width="100%" height="100%" style="border:0; border-radius: 15px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <!-- Kayıt Ol Modal (Form) -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Kayıt Ol</h2>
+            <form id="registrationForm">
+                <div class="form-group">
+                    <label for="name">Ad Soyad</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-posta</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Şifre</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="btn-submit">Üyeliği Tamamla</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-iletisim">
+                <!-- 1. Sütun: Adres -->
+                <div class="footer-contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Adres</h4>
+                        <p>Örnek Mahallesi, Örnek Sokak No: 1, Zonguldak</p>
+                    </div>
+                </div>
+                <!-- 2. Sütun: İletişim -->
+                <div class="footer-contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>İletişim</h4>
+                        <p>0500 000 00 00</p>
+                    </div>
+                </div>
+                <!-- 3. Sütun: E-Posta -->
+                <div class="footer-contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>E-Posta</h4>
+                        <p>info@example.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2024 Nova Beauty Lounge. Bu site bir demo projesidir; işletme ve iletişim bilgileri örnektir.
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hizmetlerimiz | Nova Beauty Lounge</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/logo3.png" alt="Logo" class="logo-img">
+                <div>Nova <span>Beauty Lounge</span></div>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="hizmetler.html">Hizmetlerimiz</a></li>
+                <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+                <li class="auth-section">
+                    <a href="girisyap.html" class="btn-login">Giriş Yap</a>
+                    <a href="kayit.html" class="btn-register">Kayıt Ol</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero reveal active-scroll" style="background: linear-gradient(rgba(245,245,245,0.85), rgba(255,255,255,0.95)), url('images/banner.jpg') no-repeat center center/cover;">
+            <h1>Hizmetlerimiz</h1>
+            <p>Güzelliğinizi taçlandıran profesyonel dokunuşlarımızı keşfedin.</p>
+        </section>
+
+        <!-- 1. Hizmet -->
+        <section class="info-section reveal-left">
+            <div class="content-box">
+                <h2>Cilt Bakımı</h2>
+                <p>Cildinizin ihtiyaç duyduğu neme ve canlılığa kavuşması için uzman estetisyenlerimiz eşliğinde kişiye özel cilt bakımı çözümleri sunuyoruz.</p>
+            </div>
+            <div class="image-placeholder">
+                <img src="images/islem2.jpg" alt="Cilt Bakımı" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px;">
+            </div>
+        </section>
+
+        <!-- 2. Hizmet -->
+        <section class="info-section reveal-right">
+            <div class="image-placeholder">
+                <img src="images/islem3.jpg" alt="Lazer Epilasyon" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px;">
+            </div>
+            <div class="content-box">
+                <h2>Lazer Epilasyon</h2>
+                <p>İstenmeyen tüylerden kurtulmanın en güvenli ve kalıcı yolu. Son teknoloji soğutmalı sistemlerimizle acısız bir deneyim yaşayın.</p>
+            </div>
+        </section>
+
+        <!-- 3. Hizmet -->
+        <section class="info-section reveal-left">
+            <div class="content-box">
+                <h2>Kalıcı Makyaj</h2>
+                <p>Günün her saati mükemmel görünmek isteyenler için kaş vitamini, microblading ve dudak renklendirme işlemleri.</p>
+            </div>
+            <div class="image-placeholder">
+                <img src="images/kalicimakyaj.jpg" alt="Kalıcı Makyaj" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px;">
+            </div>
+        </section>
+
+        <!-- 4. Hizmet -->
+        <section class="info-section reveal-right">
+            <div class="image-placeholder">
+                <img src="images/mekan3.jpg" alt="Masaj ve Terapi" style="width: 100%; height: 100%; object-fit: cover; border-radius: 15px;">
+            </div>
+            <div class="content-box">
+                <h2>Masaj & Terapi</h2>
+                <p>Günün yorgunluğunu atmak ve bedeninizi dinlendirmek için uzman masörlerimizle rahatlatıcı masaj terapileri.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-iletisim">
+                <!-- 1. Sütun: Adres -->
+                <div class="footer-contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Adres</h4>
+                        <p>Örnek Mahallesi, Örnek Sokak No: 1, Zonguldak</p>
+                    </div>
+                </div>
+                <!-- 2. Sütun: İletişim -->
+                <div class="footer-contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>İletişim</h4>
+                        <p>0500 000 00 00</p>
+                    </div>
+                </div>
+                <!-- 3. Sütun: E-Posta -->
+                <div class="footer-contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>E-Posta</h4>
+                        <p>info@example.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2024 Nova Beauty Lounge. Bu site bir demo projesidir; işletme ve iletişim bilgileri örnektir.
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
